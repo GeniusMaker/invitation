@@ -19,8 +19,8 @@
       "fontSize": 30,
       "color": "#0f0f0f",
       "align": "center",
-      "x": 515.25,
-      "y": 154,
+      "x": 548.25,
+      "y": 149,
       "lineHeight": 1,
       "letterSpacing": -1
     },
@@ -33,8 +33,8 @@
       "fontSize": 32,
       "color": "#7A1F2B",
       "align": "center",
-      "x": 511.25,
-      "y": 244
+      "x": 552.25,
+      "y": 222
     },
     {
       "id": "person_name",
@@ -269,8 +269,8 @@
     {
       "id": "photoBox_1788506220876",
       "label": "Photo Area 1",
-      "x": 260,
-      "y": 193,
+      "x": 313,
+      "y": 202,
       "width": 500,
       "height": 500
     }
