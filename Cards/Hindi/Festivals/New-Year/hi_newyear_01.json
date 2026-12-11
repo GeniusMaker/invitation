@@ -5,10 +5,10 @@
     "height": 1920
   },
   "tags": [
-    "With Photo",
+    "Without Photo",
     "Short"
   ],
-  "imageAsset": "REPLACE_WITH_NEW_YEAR_2027_BACKGROUND_URL",
+  "imageAsset": "https://cdn.jsdelivr.net/gh/GeniusMaker/invitation@main/Cards/Assets/Common-BG/Festivals/New-Year/hi_newyear_card01.webp",
   "photoBoxes": [
     {
       "id": "photoBox_1793612726855",
