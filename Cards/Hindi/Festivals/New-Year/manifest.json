@@ -1,3 +1,9 @@
 [
-  "hi_newyear_01.json"
+  {
+    "file": "hi_newyear_01.json",
+    "tags": [
+      "With Photo",
+      "Short"
+    ]
+  }
 ]
