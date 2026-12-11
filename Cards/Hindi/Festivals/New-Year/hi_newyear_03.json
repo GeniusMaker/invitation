@@ -9,29 +9,22 @@
     "Short"
   ],
   "imageAsset": "https://cdn.jsdelivr.net/gh/GeniusMaker/invitation@main/Cards/Assets/Common-BG/Festivals/New-Year/newyear_card03.webp",
-  "photoBoxes": [
-    {
-      "id": "photoBox_1793612726855",
-      "label": "Photo Area 1",
-      "x": 398,
-      "y": 1211,
-      "width": 300,
-      "height": 300
-    }
-  ],
+  "photoBoxes": [],
   "textFields": [
     {
       "id": "name",
       "label": "Festival Name",
       "type": "textarea",
       "defaultText": "नववर्ष 2027 की\nहार्दिक शुभकामनाएँ",
-      "x": 551,
-      "y": 883,
-      "fontSize": 55,
-      "color": "#f8f8f6",
+      "x": 542,
+      "y": 1126,
+      "fontSize": 61,
+      "color": "#ffc800",
       "fontFamily": "Rozha One",
       "lineHeight": 0.9,
-      "hidden": false
+      "hidden": false,
+      "strokeWidth": 0,
+      "strokeColor": "#000000"
     },
     {
       "id": "Gretting",
@@ -43,7 +36,7 @@
       "color": "#ffffff",
       "align": "center",
       "x": 541,
-      "y": 1032,
+      "y": 1296,
       "lineHeight": 1.4,
       "strokeColor": "#701946",
       "strokeWidth": 0
@@ -70,8 +63,8 @@
       "fontSize": 31,
       "color": "#ffc561",
       "align": "center",
-      "x": 548,
-      "y": 979,
+      "x": 551,
+      "y": 1223,
       "hidden": true
     },
     {
@@ -89,13 +82,5 @@
       "locked": false
     }
   ],
-  "shapes": [],
-  "photoBox": {
-    "id": "photoBox_1793612726855",
-    "label": "Photo Area 1",
-    "x": 270,
-    "y": 480,
-    "width": 300,
-    "height": 300
-  }
+  "shapes": []
 }
