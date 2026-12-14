@@ -13,10 +13,10 @@
     {
       "id": "photoBox_1793612726855",
       "label": "Photo Area 1",
-      "x": 398,
-      "y": 1211,
-      "width": 300,
-      "height": 300
+      "x": 424,
+      "y": 1349,
+      "width": 250,
+      "height": 250
     }
   ],
   "textFields": [
@@ -26,8 +26,8 @@
       "type": "textarea",
       "defaultText": "नववर्ष 2027 की\nहार्दिक शुभकामनाएँ",
       "x": 551,
-      "y": 883,
-      "fontSize": 55,
+      "y": 952,
+      "fontSize": 62,
       "color": "#f8f8f6",
       "fontFamily": "Rozha One",
       "lineHeight": 0.9,
@@ -43,7 +43,7 @@
       "color": "#ffffff",
       "align": "center",
       "x": 541,
-      "y": 1032,
+      "y": 1112,
       "lineHeight": 1.4,
       "strokeColor": "#701946",
       "strokeWidth": 0
@@ -54,7 +54,7 @@
       "type": "textarea",
       "defaultText": "आपका नाम",
       "x": 540,
-      "y": 1569,
+      "y": 1679,
       "fontSize": 39,
       "color": "#ffffff",
       "fontFamily": "Yatra One",
@@ -71,7 +71,7 @@
       "color": "#ffc561",
       "align": "center",
       "x": 548,
-      "y": 979,
+      "y": 1059,
       "hidden": true
     },
     {
@@ -84,7 +84,7 @@
       "color": "#ffc561",
       "align": "center",
       "x": 543,
-      "y": 1527,
+      "y": 1637,
       "hidden": true,
       "locked": false
     }
